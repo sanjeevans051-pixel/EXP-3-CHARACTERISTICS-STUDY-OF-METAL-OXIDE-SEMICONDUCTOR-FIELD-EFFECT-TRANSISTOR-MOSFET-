@@ -25,9 +25,11 @@ Drain resistance is obtained from the slope of the drain characteristic:
 rd = dVDS / dID    (with VGS kept constant)
 4. CIRCUIT DIAGRAM
 A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is varied while maintaining a constant VDS, and the corresponding ID is observed.
-[Insert LTspice Transfer Characteristics Circuit Diagram Here]
+[Insert LTspice Transfer Characteristics Circuit Diagram Here]<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/583d4c98-687a-433a-9078-27409fdc63a5" />
+
 B. Drain Characteristics – Connect the MOSFET circuit in LTspice. VDS is varied for different constant values of VGS, and the corresponding ID is observed.
-[Insert LTspice Drain Characteristics Circuit Diagram Here]
+[Insert LTspice Drain Characteristics Circuit Diagram Here]<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/3f2cfc67-2d04-4740-847e-1ced968f4cb2" />
+
 5. PROCEDURE
 A. Transfer Characteristics
 4.	Connect the MOSFET circuit as per the circuit diagram in LTspice.
@@ -69,13 +71,10 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 7			
 8			
 Repeat the observation for different constant values of VGS.
-circuit diagram
-<img width="1920" height="997" alt="Screenshot 2026-11-29 144106" src="https://github.com/user-attachments/assets/625f118b-2a2a-4313-8f78-afdd9781a203" />
-<img width="1920" height="997" alt="Screenshot 2026-11-29 144106" src="https://github.com/user-attachments/assets/63d3941a-cafa-4e6a-975e-6937a9de08a2" />
 
 Simulation Results
 <img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/70bf3354-e729-4373-83bb-bb00d0a621ed" />
-<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/aaf33edd-cf9d-431d-bf9b-eb3a69d27572" />
+<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/ea2d30ea-003f-48f9-a24f-cdfc8661e18f" />
 
  ID vs. VDS for different values of VGS.
 
